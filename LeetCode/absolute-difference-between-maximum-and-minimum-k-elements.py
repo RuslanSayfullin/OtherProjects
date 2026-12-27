@@ -9,7 +9,6 @@ class Solution:
         result: int = 0
 
         nums.sort()
-        print(nums)
 
         max_sum = 0
         min_sum = 0
